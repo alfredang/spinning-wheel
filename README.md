@@ -24,13 +24,15 @@ Spinning Wheel is a sleek, zero-dependency web app that lets you create customiz
 
 ### Key Features
 
-- **3–12 customizable entries** — type one per line, add/edit/remove freely
-- **Smooth spin animation** — cubic ease-out deceleration with realistic motion
-- **Sound effects** — tick sounds during spin and a celebratory chord on win
-- **Confetti celebration** — particle burst when the winner is selected
+- **Press the centre to spin** — the hub of the wheel is a button (the Spin the Wheel button works too)
+- **2–20 customizable entries** — type or paste one per line; your list is remembered in the browser
+- **Remove the winner** — take the winner off the wheel for the next spin, ideal for lucky draws, and restore removed winners in one click
+- **Turning sound** — pegs click past the pointer in time with the wheel and slow down as it does
+- **Celebration** — a winning jingle, balloons and confetti
+- **Settings** — switch the spinning sound, music, and balloons & confetti on or off
 - **Shuffle & Reset** — randomize entry order or restore defaults
 - **Responsive design** — works on desktop and mobile
-- **Glassmorphism UI** — dark gradient background with frosted glass cards
+- **Glassmorphism UI** — dark gradient background with frosted glass cards, styled after the [LahLah Spin](https://github.com/alfredang/lahlahspinapp) mobile app for [iPhone and iPad](https://apps.apple.com/us/app/spin-wheel-fun/id6782566345) and [Android](https://play.google.com/store/apps/details?id=com.tertiaryinfotech.spinwheelfunapp)
 
 ## Tech Stack
 
@@ -60,7 +62,7 @@ Spinning Wheel is a sleek, zero-dependency web app that lets you create customiz
 │  │         script.js               │   │
 │  │  ┌─────────┐ ┌──────────────┐   │   │
 │  │  │ Web     │ │ Confetti     │   │   │
-│  │  │ Audio   │ │ Particles    │   │   │
+│  │  │ Audio   │ │ & Balloons   │   │   │
 │  │  └─────────┘ └──────────────┘   │   │
 │  └─────────────────────────────────┘   │
 ├───────────────────────────────────────┤
@@ -74,8 +76,9 @@ Spinning Wheel is a sleek, zero-dependency web app that lets you create customiz
 spinning-wheel/
 ├── index.html          # Main HTML structure
 ├── style.css           # Glassmorphism theme & responsive layout
-├── script.js           # Wheel rendering, animation, audio & confetti
+├── script.js           # Wheel rendering, animation, audio, winners & celebration
 ├── screenshot.png      # App screenshot for README
+├── .github/workflows/  # GitHub Pages deployment
 └── README.md           # Project documentation
 ```
 
