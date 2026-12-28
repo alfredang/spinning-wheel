@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-390 -390 780 780">
+  <!-- LahLah Spin badge, with the wheel enlarged so it reads at 16px -->
+  <circle r="364" fill="#fff" stroke="#e8743b" stroke-width="52"/>
+  <g transform="translate(0 31) scale(1.2)">
+    <path fill="#e8743b" d="M0 0L0.0 -232.0A232 232 0 0 1 164.0 -164.0ZM0 0L232.0 -0.0A232 232 0 0 1 164.0 164.0ZM0 0L0.0 232.0A232 232 0 0 1 -164.0 164.0ZM0 0L-232.0 0.0A232 232 0 0 1 -164.0 -164.0Z"/>
+    <path fill="#1c1b19" d="M0 0L164.0 -164.0A232 232 0 0 1 232.0 -0.0ZM0 0L164.0 164.0A232 232 0 0 1 0.0 232.0ZM0 0L-164.0 164.0A232 232 0 0 1 -232.0 0.0ZM0 0L-164.0 -164.0A232 232 0 0 1 -0.0 -232.0Z"/>
+    <path stroke="#fff" stroke-width="18" d="M0-236V236M-236 0H236M-167-167L167 167M167-167L-167 167"/>
+    <circle r="48" fill="#1c1b19" stroke="#fff" stroke-width="28"/>
+    <path fill="#e8743b" stroke="#fff" stroke-width="40" stroke-linejoin="round" d="M0-154L-54-278H54Z"/>
+    <path fill="#e8743b" stroke="#e8743b" stroke-width="10" stroke-linejoin="round" d="M0-154L-54-278H54Z"/>
+  </g>
+</svg>

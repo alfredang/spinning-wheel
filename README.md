@@ -74,12 +74,14 @@ Spinning Wheel is a sleek, zero-dependency web app that lets you create customiz
 
 ```
 spinning-wheel/
-├── index.html          # Main HTML structure
-├── style.css           # Glassmorphism theme & responsive layout
-├── script.js           # Wheel rendering, animation, audio, winners & celebration
-├── screenshot.png      # App screenshot for README
-├── .github/workflows/  # GitHub Pages deployment
-└── README.md           # Project documentation
+├── index.html            # Main HTML structure
+├── style.css             # Glassmorphism theme & responsive layout
+├── script.js             # Wheel rendering, animation, audio, winners & celebration
+├── favicon.svg / .ico    # Browser tab icon (LahLah Spin badge)
+├── apple-touch-icon.png  # Phone home screen icon
+├── screenshot.png        # App screenshot for README
+├── .github/workflows/    # GitHub Pages deployment
+└── README.md             # Project documentation
 ```
 
 ## Getting Started
